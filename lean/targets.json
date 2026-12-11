@@ -24,6 +24,30 @@
           "value": "它给出了三次多项式在每个整数值处的精确根式取整反演,是立方取整公式以及四面体公式(把四面体数的反函数表示为反演函数 H 在自变量十八倍处的值减一)的关键一步。\n\n关键恒等式是:辅助量(目标值三分之一的立方根,加上该立方根三倍的倒数)经三次多项式 Q(即一个数的立方与该数之差的三倍)作用后,等于目标值加上目标值三倍的倒数。由于该三次多项式在从 1 到无穷的半直线上严格递增,且取整数值,而这个倒数小于一,可知辅助量的取整恰好夹在三次多项式值包围目标值的两个相邻整数之间。"
         }
       },
+      "review": {
+        "boundary_cases": "$M=1$ included: $t=3^{-1/3}$, $t+1/(3t)\\approx1.17$, $H(1)=1$, $Q(1)=0\\le1<Q(2)=18$.",
+        "correspondence": {
+          "conclusion": "$H(M)$ is the largest positive integer $m$ with $Q(m)\\le M$; equivalently $Q(H(M))\\le M<Q(H(M)+1)$.",
+          "correspondence": "oudraQ x = 3(x^3 - x) on ℤ and oudraH M = ⌊t + 1/(3t)⌋ with t = (M/3)^(1/3) are taken directly from the lemma. 'Largest positive integer m with Q(m) ≤ M' is IsGreatest {m : ℤ | 1 ≤ m ∧ Q m ≤ M} (H M), and the bracket Q(H(M)) ≤ M < Q(H(M)+1) is stated separately, for every M ≥ 1 as in the source. The set is nonempty (m=1, Q(1)=0) and the statement is not vacuous; key_lemma is the right role.",
+          "definitions": "$Q(x)=3(x^3-x)$ on integers. $t=(M/3)^{1/3}$ (positive real cube root), $H(M)=\\lfloor t+1/(3t)\\rfloor$.",
+          "hypotheses": "$M\\ge1$ integer.",
+          "reviewer": "site-review-SSpKa7LpoXZIv1H45pj_EzmGwqsymITxZdRv5s2WSy0",
+          "scope": "Original curated target direct-53d36f7ab5ef7fb4b1c52332 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "Let $Q(x)=3(x^3-x)$. For every integer $M\\ge1$ put $t=(M/3)^{1/3}$ and $H(M)=\\lfloor t+\\frac1{3t}\\rfloor$. Then $H(M)$ is the largest positive integer $m$ with $Q(m)\\le M$; equivalently $Q(H(M))\\le M<Q(H(M)+1)$."
+        },
+        "dependencies": "Strict monotonicity of $Q$ on $[1,\\infty)$ and the identity $Q(b)=M+1/(3M)$ for $b=t+1/(3t)$.",
+        "domains": "$M$ a positive integer; $m$ ranges over positive integers; $t$ real; $H(M)\\in\\mathbb Z$.",
+        "evidence": {
+          "audit_sha256": "5eecdf34dfd32593f62a1aa45170bdd0ab63e64a7a6484896705f2bdddde3c5a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "b5c87187c0e525fd768be3b8efffbc9261dd1031aa8a202c921853e5350f9a3b"
+        },
+        "nonvacuity": "Holds for every $M\\ge1$; e.g. $M=18$: $t=6^{1/3}\\approx1.817$, $t+1/(3t)\\approx2.0006$, $H(18)=2$ and $Q(2)=18\\le18<Q(3)=72$; the source checks the bracket for $1\\le M\\le10000$; the set $\\{m\\ge1:Q(m)\\le M\\}$ contains $m=1$ since $Q(1)=0$.",
+        "preparer": "site-publication-37c49216dad8de1dc2c7206bdd054166714ac48e",
+        "reviewer": "site-review-SSpKa7LpoXZIv1H45pj_EzmGwqsymITxZdRv5s2WSy0",
+        "source_sha256": "aeb7b2def51bc381a92ebf83e7c9e6e8195024d7351e8a48d8b21d3e8fac7f5b",
+        "target_digest": "92822c6d21381a713afa2f0bd6e9e7a4cf2f3beb56f83cc493e3025125fc9403"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "37c49216dad8de1dc2c7206bdd054166714ac48e",
         "sha256": "aeb7b2def51bc381a92ebf83e7c9e6e8195024d7351e8a48d8b21d3e8fac7f5b"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "92822c6d21381a713afa2f0bd6e9e7a4cf2f3beb56f83cc493e3025125fc9403"
     }
   }
