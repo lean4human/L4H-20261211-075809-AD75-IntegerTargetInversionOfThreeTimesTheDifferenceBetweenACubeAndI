@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-075809-AD75-IntegerTargetInversionOfThreeTimesTheDifferenceBetweenACubeAndI",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "Let $Q(x)=3(x^3-x)$. For every integer $M\\ge1$ put $t=(M/3)^{1/3}$ and $H(M)=\\lfloor t+\\frac1{3t}\\rfloor$. Then $H(M)$ is the largest positive integer $m$ with $Q(m)\\le M$; equivalently $Q(H(M))\\le M<Q(H(M)+1)$.",
+          "title": "Integer-target inversion of three times the difference between a cube and its base",
+          "value": "It gives an exact floor-of-radical inversion of a cubic at every integer value, the key step behind the cubic floor formula and the tetrahedral formula expressing the inverse tetrahedral sequence as one less than the inversion function H at eighteen times the argument.\n\nThe key identity is that the auxiliary quantity, the sum of the cube root of one third of the target and the reciprocal of three times that cube root, is sent by the cubic Q (three times the difference between the cube of a number and the number itself) to the sum of the target and the reciprocal of three times the target. Since the cubic is strictly increasing on the half-line from 1 to infinity, and it takes integer values while this reciprocal is less than one, this places the floor of the auxiliary quantity exactly between the integers whose values under the cubic bracket the target."
+        },
+        "zh": {
+          "statement": "设 $Q(x)=3(x^3-x)$。对每个整数 $M\\ge1$,令 $t=(M/3)^{1/3}$,$H(M)=\\lfloor t+\\frac1{3t}\\rfloor$。则 $H(M)$ 是满足 $Q(m)\\le M$ 的最大正整数 $m$;等价地,$Q(H(M))\\le M<Q(H(M)+1)$。",
+          "title": "一个数的立方与该数之差的三倍在整数目标处的反演",
+          "value": "它给出了三次多项式在每个整数值处的精确根式取整反演,是立方取整公式以及四面体公式(把四面体数的反函数表示为反演函数 H 在自变量十八倍处的值减一)的关键一步。\n\n关键恒等式是:辅助量(目标值三分之一的立方根,加上该立方根三倍的倒数)经三次多项式 Q(即一个数的立方与该数之差的三倍)作用后,等于目标值加上目标值三倍的倒数。由于该三次多项式在从 1 到无穷的半直线上严格递增,且取整数值,而这个倒数小于一,可知辅助量的取整恰好夹在三次多项式值包围目标值的两个相邻整数之间。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 44–52",
+        "path": "README.md",
+        "prior_credit": "Haobo Ma and Wenlin Zhang (this note).",
+        "revision": "37c49216dad8de1dc2c7206bdd054166714ac48e",
+        "sha256": "aeb7b2def51bc381a92ebf83e7c9e6e8195024d7351e8a48d8b21d3e8fac7f5b"
+      },
+      "state": "preparing",
+      "target_digest": "92822c6d21381a713afa2f0bd6e9e7a4cf2f3beb56f83cc493e3025125fc9403"
+    }
+  }
 }
